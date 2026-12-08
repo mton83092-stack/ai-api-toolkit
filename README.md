@@ -89,7 +89,7 @@ so you can edit or extend it.
 - base_url guide: <https://tcpojia.top/posts/base-url-guide>
 - Client setup (Cherry Studio / Open WebUI / Cursor / CLI): <https://tcpojia.top/posts/client-setup-hub>
 
-Contact: Telegram <https://t.me/tianci88666> · @tian1788888 · support@tianci888.xyz
+Contact: Telegram <https://t.me/tcpjai> · @tian1788888 · support@tianci888.xyz
 
 ## License
 
