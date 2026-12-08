@@ -1,0 +1,10 @@
+code,layer,meaning,first_action,retry
+401,auth,identity not accepted,check Authorization header and Bearer spacing,no
+402,billing,quota or balance exhausted,check account balance,no
+403,permission,authenticated but not allowed,read message: model disabled / IP restricted / key blocked,no
+404,routing,path not found,check the actual path in the error body and duplicated /v1,no
+429,rate limit,too many requests or concurrency,back off and respect Retry-After,yes
+500,upstream,internal error,retry later or switch model,yes
+502,upstream,gateway got an invalid upstream response,switch model to test the channel,yes
+503,upstream,service unavailable or no channel,switch model or wait,yes
+504,upstream,gateway timed out waiting upstream,shrink input or switch model,yes
